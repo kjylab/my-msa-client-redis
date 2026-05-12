@@ -11,7 +11,7 @@ plugins {
     id("maven-publish")
 }
 
-group = "com.github.kanei0415"
+group = "com.github.kjylab"
 version = "1.0.0"
 
 dependencies {
@@ -33,7 +33,7 @@ dependencies {
 publishing {
     publications {
         create<MavenPublication>("mavenJava") {
-            artifactId = "ktcloud-market-msa-client-redis"
+            artifactId = "my-msa-client-redis"
             from(components["java"])
         }
     }
