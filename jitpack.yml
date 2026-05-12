@@ -5,4 +5,4 @@ before_install:
   - chmod +x gradlew
 
 install:
-  - ./gradlew :client-redis:publishToMavenLocal -Pgroup=com.github.kanei0415 -Pversion=$JITPACK_VERSION
+  - ./gradlew :client-redis:publishToMavenLocal -Pgroup=com.github.kjylab -Pversion=$JITPACK_VERSION
